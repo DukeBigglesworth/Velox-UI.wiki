@@ -1,26 +1,12 @@
-# API Reference
+# Velox Wiki
 
-## `Velox:CreateWindow(options)`
+Velox is a Lua UI library for Roblox scripts. This guide covers setup, layouts, themes, widgets, images, and the window controls.
 
-Common options:
+- [[Getting Started]]
+- [[Layouts and Themes]]
+- [[Widgets]]
+- [[Images and Backgrounds]]
+- [[Window and Mobile Controls]]
+- [[API Reference]]
 
-| Option | Default | Purpose |
-| --- | --- | --- |
-| `Title` | `"Velox UI"` | Main window title |
-| `SubTitle` | library subtitle | Small line beneath the title |
-| `Size` | 680 × 480 | Window size as a `UDim2` |
-| `Preset` | `Classic` | `Classic`, `Topbar`, `Rail`, or `Command` |
-| `Theme` | `Obsidian` | Built-in color theme |
-| `BackgroundImage` | empty | Background image address or asset ID |
-| `BackgroundImageTransparency` | `0.18` | Image transparency from 0 to 1 |
-| `ShowSearch` | `true` | Show widget search where the layout has room |
-| `MobileToggle` | `true` | Show the draggable minimized bubble |
-| `MinimizeKey` | Right Control | Keyboard shortcut for minimizing |
-
-The returned window object includes `CreateTab`, `SetTheme`, `SetBackgroundImage`, `SetLogo`, `ToggleScanlines`, `ToggleVignette`, `ToggleRainbowBorder`, and `OpenCustomizer`.
-
-## Tabs and widgets
-
-`window:CreateTab(name, icon)` returns a tab object. Use its `Create...` methods to add controls. Buttons and widgets accept a `Callback` function where applicable. Dropdown choices are supplied through `Items`.
-
-Each tab object also has `Clear()` to remove its widgets. The window's `Tabs` array contains the tabs that have been created.
+The library source is `Velox.lua`. The showcase scripts use the same controls in each layout, so they are useful when comparing page structure.
